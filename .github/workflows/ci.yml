@@ -20,7 +20,7 @@ jobs:
       matrix:
         os: [ubuntu-latest, macos-15-intel, macos-15]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
       - run: rustup toolchain install 1.95.0 --profile minimal --component rustfmt --component clippy
@@ -30,7 +30,7 @@ jobs:
     name: package verify
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
       - run: rustup toolchain install 1.95.0 --profile minimal
@@ -41,7 +41,7 @@ jobs:
     name: windows build
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
       - run: rustup toolchain install 1.95.0 --profile minimal --component clippy --target x86_64-pc-windows-msvc
